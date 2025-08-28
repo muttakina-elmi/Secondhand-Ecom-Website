@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Management Form</title>
+     <link rel="stylesheet" href="rifa-style.css">
+</head>
+<body>
+
+    <h2>Add / Edit Product</h2>
+
+     <div class="auth-container">
+    <form action ="shop.php" id="productForm" method="POST">
+        <label>Product Title:</label>
+        <input type="text" name="title" placeholder="Enter product title" required>
+
+        <label>Description:</label>
+        <textarea name="description" placeholder="Enter product description" rows="4"></textarea>
+
+        <label>Price:</label>
+        <input type="number" name="price" step="0.01" placeholder="Enter price" required>
+
+        <label>Condition:</label>
+        <select name="condition" required>
+            <option value="">Select condition</option>
+            <option value="new">New</option>
+            <option value="used">Used</option>
+            <option value="refurbished">Refurbished</option>
+        </select>
+
+        <label>Category:</label>
+        <select name="category_id" required>
+            <option value="">Select category</option>
+            <option value="1">Electronics</option>
+            <option value="2">Books</option>
+            <option value="3">Clothes</option>
+        </select>
+
+        <label>Image URL:</label>
+        <input type="text" name="image_url" placeholder="Enter image URL">
+
+        <button type="submit">Save Product</button>
+    </form>
+</div>
+
+
+</body>
+</html>

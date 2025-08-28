@@ -1,0 +1,140 @@
+
+body{
+    background: #F2E9E4;
+}
+.auth-container {
+    max-width: 400px;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.auth-container h2 {
+    margin-bottom: 20px;
+    color: #9A8C98;
+}
+
+.auth-container input,
+.auth-container button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+}
+
+.auth-container input:focus {
+    outline: none;
+    border-color: #b2967d;
+    box-shadow: 0 0 4px rgba(74,144,226,0.4);
+}
+
+.auth-container button {
+    background: #C9ADA7;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.auth-container button:hover {
+    background: #9A8C98;
+}
+
+.auth-container a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #8E9AAF;
+    text-decoration: none;
+}
+
+.auth-container a:hover {
+    text-decoration: underline;
+    color: #827081;
+}
+
+.profile-container {
+    max-width: 600px;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.profile-container h2 {
+    color: #C9ADA7;
+    margin-bottom: 15px;
+}
+
+.profile-actions {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+.btn {
+    background: #9A8C98;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.btn:hover {
+    background: #4A4E69;
+}
+
+.btn.logout {
+    background: #C9ADA7;
+}
+
+.btn.logout:hover {
+    background: #db7f8e;
+}
+
+.auth-container select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+    background: #F2E9E4;
+    color: #22223B;
+    cursor: pointer;
+    transition: border-color 0.3s, box-shadow 0.3s;
+
+}
+
+.auth-container select:focus {
+    outline: none;
+    border-color: #b2967d;
+    box-shadow: 0 0 4px rgba(74,144,226,0.4);
+}
+
+
+.auth-container select-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.auth-container select-wrapper::after {
+    content: "▾"; 
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    color: #827081;
+}

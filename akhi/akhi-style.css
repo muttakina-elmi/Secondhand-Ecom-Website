@@ -1,0 +1,160 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #F2E9E4;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #4a4e69;
+    margin-bottom: 30px;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #9a8c98;
+    color: white;
+    font-weight: bold;
+}
+
+tr:hover {
+    background: #e3d5ca;
+}
+
+
+input[type="number"] {
+    width: 60px;
+    padding: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+
+input[type="submit"], 
+a.btn, 
+a.checkout-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 5px 0;
+    background: #9a8c98;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+input[type="submit"]:hover,
+a.btn:hover,
+a.checkout-btn:hover {
+    background: #4a4e69;
+}
+
+
+a {
+    color: #a3001b;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+
+p {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+
+form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+form input[type="text"],
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.auth-container h2 {
+    margin-bottom: 20px;
+    color: #9A8C98;
+}
+
+.auth-container input,
+.auth-container button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+}
+
+.auth-container input:focus {
+    outline: none;
+    border-color: #b2967d;
+    box-shadow: 0 0 4px rgba(74,144,226,0.4);
+}
+
+.auth-container button {
+    background: #C9ADA7;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.auth-container button:hover {
+    background: #9A8C98;
+}
+
+.auth-container a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #8E9AAF;
+    text-decoration: none;
+}
+
+.auth-container a:hover {
+    text-decoration: underline;
+    color: #827081;
+}

@@ -1,0 +1,137 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #F2E9E4;
+    color: #333;
+    padding: 30px;
+}
+
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2rem;
+    color: #9A8C98;
+}
+
+
+.orders-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+
+.order-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.order-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+
+.status {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    text-transform: capitalize;
+    font-weight: bold;
+}
+
+.status.delivered {
+    background: #28a745;
+    color: white;
+}
+
+.status.pending {
+    background: #C9ADA7;
+    color: #333;
+}
+
+.status.cancelled {
+    background: #dc3545;
+    color: white;
+}
+
+
+.order-details p {
+    margin: 6px 0;
+    font-size: 0.95rem;
+}
+
+
+.order-details table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.order-details th, .order-details td {
+    padding: 8px 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.order-details th {
+    background: #C9ADA7;
+    color: white;
+}
+
+
+.order-card a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 16px;
+    background: #9A8C98;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.order-card a:hover {
+    background: #4A4E69;
+}
+
+
+@media screen and (max-width: 768px) {
+    .orders-container {
+        padding: 0 10px;
+    }
+    .order-header {
+        flex-direction: column;
+        gap: 5px;
+    }
+    .order-card a {
+        width: 100%;
+        text-align: center;
+    }
+}
